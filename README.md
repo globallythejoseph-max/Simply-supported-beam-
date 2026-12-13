@@ -10,7 +10,7 @@ A growing collection of my structural and civil engineering analysis projects.
 *More projects coming soon.*
 
 ## About
-Add a short intro about yourself here: your name, your degree/year, and what you want to specialise in.
+I'm **Oko Joseph**, a first-class Civil Engineering student with a strong interest in startups and Python. I enjoy combining engineering fundamentals with code, starting with structural analysis, by turning hand calculations and spreadsheets into reproducible Python tools. This repository documents that work as I build it.
 
 ## Contact
-Add your email here (and LinkedIn once it is working again).
+Email: [globallythejoseph@gmail.com](mailto:globallythejoseph@gmail.com)
